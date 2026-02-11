@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build
+dist/
+build/
+
+# coverage
+coverage/
+
+# editor files
+.vscode/
+.idea/
+
+# optional
+package-lock.json
+
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build
+dist/
+build/
+
+# coverage
+coverage/
+
+# editor files
+.vscode/
+.idea/
+
+# optional
+package-lock.json
